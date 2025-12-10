@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: head}"></head>
+<body>
+    <nav th:replace="~{fragments/header :: navbar}"></nav>
+    
+    <div class="container mt-5">
+        <div class="jumbotron text-center bg-light p-5 rounded">
+            <h1 class="display-4" th:text="#{home.title}">Welcome</h1>
+            <p class="lead" th:text="#{home.description}">Product Management System with Spring Data</p>
+            <hr class="my-4">
+            <a class="btn btn-primary btn-lg" th:href="@{/products}" role="button">
+                <i class="fas fa-box"></i> <span th:text="#{home.view.products}">View Products</span>
+            </a>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <i class="fas fa-plus-circle fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Create</h5>
+                        <p class="card-text">Add new products to your inventory</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <i class="fas fa-edit fa-3x text-success mb-3"></i>
+                        <h5 class="card-title">Update</h5>
+                        <p class="card-text">Modify product information easily</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <i class="fas fa-trash-alt fa-3x text-danger mb-3"></i>
+                        <h5 class="card-title">Delete</h5>
+                        <p class="card-text">Remove products from inventory</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer th:replace="~{fragments/footer :: footer}"></footer>
+    <div th:replace="~{fragments/footer :: scripts}"></div>
+</body>
+</html>
